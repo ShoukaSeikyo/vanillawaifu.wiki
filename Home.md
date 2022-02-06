@@ -67,16 +67,18 @@ Le coffre n'est pas protégé par la destruction causée par [l'ender dragon](ht
 
 Lorsqu'un joueur prend deux même outils du même matériel, il gagne des effets sur les blocs. Les deux outils sont endommagés lors de l'utilisation.
 
-> HACHE
-> Les bûches se cassent autour d'une bûche que le joueur détruit.
+> HACHE: Les bûches se cassent autour d'une bûche que le joueur détruit.
+>
+> PIOCHE ET PELLE: Les blocs adjacents sont détruits en même temps.
+>
+> FAUX: Toutes pousses à maturité dans la ligne — dans une limite de 15 blocs — que le joueur regarde sont récoltés avec un clic droit.
 
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/dshovel.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/dpick.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/dhoe.gif)
 ![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/daxe.gif)
 
-> PIOCHE ET PELLE
-> Les blocs adjacents sont détruits en même temps.
 
-> FAUX
-> Toutes pousses à maturité dans la ligne — dans une limite de 15 blocs — que le joueur regarde sont récoltés avec un clic droit.
 
 ***
 
