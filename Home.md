@@ -10,36 +10,28 @@ Le mod a pour principe d'ajouter des fonctionnalités au jeu avec seulement les 
 
 Les [alambics](https://minecraft.fandom.com/fr/wiki/Alambic) peuvent être enchantés à l'aide de livres enchantés et d'une enclume.
 
-![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/blob/master/images/shot_210722_111525.png?raw=true)
+> BANE OF ARTHROPODS: Diminue la durée d'infusion de l'ingrédient.
+>
+> EFFICIENCY: Diminue la durée d'infusion de l'ingrédient.
+>
+> UNBREAKING: Augmente le nombre de potions pouvant être infusées par la poudre de blaze.
+>
+> FIRE_ASPECT: Augmente le nombre de potions pouvant être infusées par la poudre de blaze.
+>
+> SILK TOUCH: Désactive l'extraction des potions lorsqu'un ingrédient est présent.
 
-> BANE OF ARTHROPODS
-> 
-> Diminue la durée d'infusion de l'ingrédient.
-
-> EFFICIENCY
-> 
-> Diminue la durée d'infusion de l'ingrédient.
-
-> UNBREAKING
-> 
-> Augmente le nombre de potions pouvant être infusées par la poudre de blaze.
-
-> FIRE_ASPECT
-> 
-> Augmente le nombre de potions pouvant être infusées par la poudre de blaze.
-
-> SILK TOUCH
-> 
-> Désactive l'extraction des potions lorsque l'alambic est en cours d'infusion.
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/enchantbrewing.gif)
 
 ## Artisanat Automatisé
 
-***
+L'établi peut maintenant être couplé à un distributeur pointant vers celui-ci pour automatiser l'artisanat.
+
+Lorsque le distributeur reçoit un signal de redstone, l'inventaire de celui-ci est comparé aux recettes pour éjecter l'objet au travers de l'établi.
+Si un bloc ayant un inventaire se trouve de l'autre côté de l'établi, l'objet sera déposé à l'intérieur de celui-ci.
+
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/dispensercraft.gif)
 
 ## Boîtes Shulker Cloud
-
-![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/blob/master/images/shot_210722_115316.png?raw=true)
-![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/blob/master/images/shot_210722_115333.png?raw=true)
 
 Les [boîtes de shulker](https://minecraft.fandom.com/fr/wiki/Bo%C3%AEte_de_Shulker) peuvent maintenant accéder à un système de stockage virtuel où elles partagent le même contenu.
 
@@ -48,7 +40,8 @@ Pour connecter une boîte au système, il suffit de la renommer et de la combine
 Un nom préfixé de deux points `:` ne peut être créé que par le joueur. Ce canal est défini comme privé.
 
 Lorsqu'elle est cassée, si elle n'était pas publique ou que le propriétaire du canal privé n'était pas celui qui l'a cassé, elle perd son canal.
-***
+
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/cloudbox.gif)
 
 ## Coffre à liste blanche
 
@@ -60,8 +53,6 @@ Il suffit de mettre un coffre dans l'inventaire de [l'établi](https://minecraft
 
 La liste blanche est retirée lorsque le coffre est détruit par un joueur autorisé.
 Le coffre n'est pas protégé par la destruction causée par [l'ender dragon](https://minecraft.fandom.com/fr/wiki/Ender_Dragon).
-
-***
 
 ## Double Outils
 
@@ -77,10 +68,6 @@ Lorsqu'un joueur prend deux même outils du même matériel, il gagne des effets
 ![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/dpick.gif)
 ![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/dhoe.gif)
 ![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/daxe.gif)
-
-
-
-***
 
 ## Entennoirs Enchantés
 
@@ -108,37 +95,23 @@ Les [entonnoirs](https://minecraft.fandom.com/fr/wiki/Entonnoir) peuvent être e
 > 
 > Permet d'élargir la zone de collecte des objets au-dessus de celui-çi
 
-***
-
 ## Four Enchantés
 
 Les fours peuvent être enchantés à l'aide de livres enchantés et d'une enclume.
 
 ![](https://raw.githubusercontent.com/ShoukaSeikyo/shoukaseikyo.github.io/master/images/shot_210722_110448.png)
 
-> SMITE
-> 
-> Diminue la durée de cuisson nécessaire et augmente la consommation de carburant.
-
-> EFFICIENCY
-> 
-> Diminue la durée de cuisson nécessaire et augmente la consommation de carburant.
-
-> FORTUNE
-> 
-> Augmente le nombre d'objets résultant de la cuisson.
-
-> FLAME
-> 
-> Permet de ne pas consommer de carburant lorsque le four est inactif.
-
-> UNBREAKING
-> 
-> Augmente la durée des carburants.
-
-> FIRE_ASPECT
-> 
-> Augmente la durée des carburants.
+> SMITE: Diminue la durée de cuisson nécessaire et augmente la consommation de carburant.
+>
+> EFFICIENCY: Diminue la durée de cuisson nécessaire et augmente la consommation de carburant.
+>
+> FORTUNE: Augmente le nombre d'objets résultant de la cuisson.
+>
+> FLAME: Permet de ne pas consommer de carburant lorsque le four est inactif.
+>
+> UNBREAKING: Augmente la durée des carburants.
+>
+> FIRE_ASPECT: Augmente la durée des carburants.
 
 ## MobSpawners adaptatifs
 
