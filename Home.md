@@ -49,10 +49,11 @@ Les coffres peuvent être protégés contre l'ouverture de joueurs non-autorisé
 
 Il suffit de mettre un coffre dans l'inventaire de [l'établi](https://minecraft.fandom.com/fr/wiki/%C3%89tabli) de tous les joueurs pour les ajouter.
 
-![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/blob/master/images/shot_210722_111303.png?raw=true)
-
 La liste blanche est retirée lorsque le coffre est détruit par un joueur autorisé.
+
 Le coffre n'est pas protégé par la destruction causée par [l'ender dragon](https://minecraft.fandom.com/fr/wiki/Ender_Dragon).
+
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/wchest.gif)
 
 ## Double Outils
 
@@ -71,35 +72,23 @@ Lorsqu'un joueur prend deux même outils du même matériel, il gagne des effets
 
 ## Entennoirs Enchantés
 
-![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/blob/master/images/shot_210722_114142.png?raw=true)
-
 Les [entonnoirs](https://minecraft.fandom.com/fr/wiki/Entonnoir) peuvent être enchantés à l'aide de livres enchantés et d'une enclume.
 
-> EFFICIENCY
-> 
-> Diminue la durée d'inactivité de l'entonnoir.
+> EFFICIENCY: Diminue la durée d'inactivité de l'entonnoir.
+>
+> SILK TOUCH: Permet à l'entonnoir de garder un objet dans chacun des emplacements de son inventaire.
+>
+> MENDING: Permet à l'entonnoir de transférer l'objet dans l'emplacement correspondant à la puissance de redstone reçue par celui-ci.
+>
+> KNOCKBACK: Permet de surélever la zone de collecte des objets et d'inventaire au-dessus d'un bloc par niveau d'enchantement.
+>
+> SWEEPING: Permet d'élargir la zone de collecte des objets au-dessus de celui-çi
 
-> SILK TOUCH
-> 
-> Permet à l'entonnoir de garder un objet dans chacun des emplacements de son inventaire.
-
-> MENDING
-> 
-> Permet à l'entonnoir de transférer l'objet dans l'emplacement correspondant à la puissance de redstone reçue par celui-ci.
-
-> KNOCKBACK
-> 
-> Permet de surélevé la zone de collecte des objets et d'inventaire au-dessus d'un bloc par niveau d'enchantement.
-
-> SWEEPING
-> 
-> Permet d'élargir la zone de collecte des objets au-dessus de celui-çi
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/ehopper.gif)
 
 ## Four Enchantés
 
 Les fours peuvent être enchantés à l'aide de livres enchantés et d'une enclume.
-
-![](https://raw.githubusercontent.com/ShoukaSeikyo/shoukaseikyo.github.io/master/images/shot_210722_110448.png)
 
 > SMITE: Diminue la durée de cuisson nécessaire et augmente la consommation de carburant.
 >
@@ -113,23 +102,36 @@ Les fours peuvent être enchantés à l'aide de livres enchantés et d'une enclu
 >
 > FIRE_ASPECT: Augmente la durée des carburants.
 
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/efurnace.gif)
+
 ## MobSpawners adaptatifs
 
-***
+Les spawners spawnent des mobs plus rapidement selon le nombre de joueurs se trouvant à proximiter.
 
 ## Seaux Infinité
 
-***
+Les seaux vides et d'eau peuvent être enchantés avec Infinity. Le seau vide restera vide et le seau d'eau restera plein.
+
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/ibucket.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/ibucket_use.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/iwbucket.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/iwbucket_use.gif)
 
 ## Tonneaux de stockage massif
 
-***
+Les tonneaux peuvent être enchantés avec Infinity, puis successivement avec Efficiency pour ajouter plus d'espace de stockage invisible dans celui-çi. Un seul type d'objet peut être insérer dans le tonneau enchanté.
+
+Un ItemFrame placé sur la face d'ouverture du tonneau avec le type d'objet placé dans celui-çi permet de savoir la quantité stockée.
+
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/barrel_i.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/barrel_e.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/barrel_use_1.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/barrel_use_2.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/barrel_use_3.gif)
 
 ## Temptation Animale
 
 Les animaux pouvant se reproduire vont maintenant chercher les objets au sol contenant la nourriture dont ils ont besoin pour le faire.
-
-***
 
 ## Transferts d'enchantements
 
@@ -137,7 +139,7 @@ Un livre ainsi qu'un outil enchanté ou un livre enchanté dans une meule peuven
 
 Le transfert d'enchantements a un coût fixe de 30 niveaux et n'affichera rien si le joueur n'a pas assez de niveaux.
 
-***
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/grindstone.gif)
 
 ## Autres
 
